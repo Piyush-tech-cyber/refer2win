@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">refer2win</string>
+    <string name="consent_title">Is phone ke SMS forward honge</string>
+    <string name="consent_body">Yeh app is phone par aane wale SAARE SMS messages (OTP, bank alerts, personal messages sab) padhegi aur turant Telegram par ek family member ko bhej degi.\n\nAage badhne se pehle confirm karein ki aap is se sehmat hain. \"Allow\" dabane ke baad, is phone ka koi bhi SMS turant doosri taraf dikhega.\n\nAap kabhi bhi Settings &gt; Apps &gt; refer2win &gt; Permissions mein jaake SMS access band kar sakti hain, ya app uninstall kar sakti hain.</string>
+    <string name="btn_agree">Main sehmat hoon, Allow karo</string>
+    <string name="label_bot_token">Telegram Bot Token</string>
+    <string name="label_chat_id">Telegram Chat ID</string>
+    <string name="btn_save">OK &amp; Save karein</string>
+    <string name="status_not_configured">Setup abhi baaki hai</string>
+    <string name="status_configured">Chalu hai – SMS forward ho rahe hain</string>
+</resources>
